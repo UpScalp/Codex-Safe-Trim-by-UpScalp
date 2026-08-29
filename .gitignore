@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtualenvs
+.venv/
+venv/
+
+# Local recovery outputs
+candidate/
+backups/
+*.candidate.jsonl
+manifest.json
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local smoke-test backup output
+codex-safe-trim-backups/
+fixtures/codex-safe-trim-backups/

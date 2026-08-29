@@ -1,0 +1,8 @@
+include README.md LICENSE SECURITY.md CHANGELOG.md RELEASE_NOTES.md PUBLICATION_CHECKLIST.md CODE_OF_CONDUCT.md CONTRIBUTING.md
+include pyproject.toml setup.cfg
+recursive-include docs *.md
+recursive-include examples *.py *.md
+recursive-include fixtures *.json *.jsonl *.md
+recursive-include scripts *.py
+recursive-include src *.py
+recursive-include tests *.py

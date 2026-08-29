@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-safe-trim"
+version = "0.2.0"
+description = "Backup-first, manifest-verified recovery tool for oversized local Codex conversations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "UpScalp", email = "info@upscalp.app"}]
+keywords = ["codex", "jsonl", "recovery", "backup", "local-first"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+Homepage = "https://upscalp.app"
+
+[project.scripts]
+codex-safe-trim = "codex_safe_trim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
